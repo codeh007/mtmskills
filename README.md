@@ -26,6 +26,13 @@ npx skills add . --all --global --yes --full-depth
 - https://github.com/lennney/stop-that-shit
 - https://github.com/humanlayer/skills/tree/main/plugins/show-me/skills/show-me - 画图告诉我
 
+## 未分类
+
+No.05 kajisho5 / ffmpeg-skill：github.com/kajisho5/ffmpeg-skill
+No.04 google / skills：github.com/google/skills
+No.03 microsoft / VibeVoice：github.com/microsoft/VibeVoice
+No.02 mvanhorn / last30days-skill：github.com/mvanhorn/last30days-skill
+
 # harness 框架收集
 
 - https://github.com/garrytan/gstack
