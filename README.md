@@ -33,6 +33,9 @@ No.04 google / skills：github.com/google/skills
 No.03 microsoft / VibeVoice：github.com/microsoft/VibeVoice
 No.02 mvanhorn / last30days-skill：github.com/mvanhorn/last30days-skill
 
+-[开源剪影(平替)](https://github.com/jub0t/concat)
+
+
 # harness 框架收集
 
 - https://github.com/garrytan/gstack
