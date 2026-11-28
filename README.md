@@ -98,3 +98,8 @@ https://github.com/yikart/AiToEarn
 
 - https://github.com/hugohe3/ppt-master - 以SVG为基础最终输出完整的PPT文档
 - https://github.com/op7418/guizang-ppt-skill
+
+
+## 网络安全
+
+- https://github.com/elementalsouls/Claude-BugHunter
