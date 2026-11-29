@@ -69,6 +69,7 @@ No.02 mvanhorn / last30days-skill：github.com/mvanhorn/last30days-skill
 - https://pols.dev/slop.md - 避免AI味.
 - https://github.com/Nutlope/hallmark - A design skill for Claude Code, Cursor, and Codex that refuses to look AI-generated.
 - https://github.com/GoogleChrome/modern-web-guidance
+- https://github.com/google-labs-code/stitch-skills - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 
 
 ## 去AI味 - 文字
