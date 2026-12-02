@@ -114,3 +114,8 @@ https://github.com/yikart/AiToEarn
 ## 网络安全
 
 - https://github.com/elementalsouls/Claude-BugHunter
+
+## 视频自动配音
+
+- [Seed Audio 1.5 发布，影视级配音]
+
