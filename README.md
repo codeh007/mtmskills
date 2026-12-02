@@ -119,3 +119,6 @@ https://github.com/yikart/AiToEarn
 
 - [Seed Audio 1.5 发布，影视级配音]
 
+## 视频nixiang
+- [rea-video](
+
