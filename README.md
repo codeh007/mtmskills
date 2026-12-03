@@ -120,5 +120,9 @@ https://github.com/yikart/AiToEarn
 - [Seed Audio 1.5 发布，影视级配音]
 
 ## 视频nixiang
-- [rea-video](
+- [rea-video]
+
+## 动画制作
+
+- [openmotion](https://github.com/nexu-io/openmotion)
 
