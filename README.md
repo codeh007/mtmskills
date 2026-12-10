@@ -126,3 +126,9 @@ https://github.com/yikart/AiToEarn
 
 - [openmotion](https://github.com/nexu-io/openmotion)
 
+## 记忆
+
+- https://github.com/hindsightai/hindsight - Hindsight: Agent Memory That Learns
+
+
+
