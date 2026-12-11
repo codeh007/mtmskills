@@ -131,4 +131,12 @@ https://github.com/yikart/AiToEarn
 - https://github.com/hindsightai/hindsight - Hindsight: Agent Memory That Learns
 
 
+## 端侧模型
+
+- [mirage](https://cactuscompute.com/blog/mirage) 22M体积可嵌入到浏览器的视觉模型.A small vision model that describes images, finds objects, reads text, draws masks and fills structured forms, locally on consumer hardware.
+
+
+- 
+
+
 
