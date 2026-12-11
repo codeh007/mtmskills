@@ -114,6 +114,7 @@ https://github.com/yikart/AiToEarn
 ## 网络安全
 
 - https://github.com/elementalsouls/Claude-BugHunter
+- https://github.com/jiwoochris/artex-global/
 
 ## 视频自动配音
 
