@@ -115,6 +115,9 @@ https://github.com/yikart/AiToEarn
 
 - https://github.com/elementalsouls/Claude-BugHunter
 - https://github.com/jiwoochris/artex-global/
+- https://github.com/BitterSecurity/Decepticon 红队. Autonomous Hacking Agent for Red Team
+
+
 
 ## 视频自动配音
 
