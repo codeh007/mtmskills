@@ -129,6 +129,7 @@ https://github.com/yikart/AiToEarn
 ## 动画制作
 
 - [openmotion](https://github.com/nexu-io/openmotion)
+- (cinetic)[https://github.com/Leonxlnx/cinetic] - 程序化影片制作,Cinematic launch films and motion design from code, directed by your coding agent.
 
 ## 记忆
 
