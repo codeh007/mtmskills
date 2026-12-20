@@ -32,6 +32,9 @@ No.05 kajisho5 / ffmpeg-skill：github.com/kajisho5/ffmpeg-skill
 No.04 google / skills：github.com/google/skills
 No.03 microsoft / VibeVoice：github.com/microsoft/VibeVoice
 No.02 mvanhorn / last30days-skill：github.com/mvanhorn/last30days-skill
+- [GNM](https://github.com/google/GNM) - 人像3d建模, 给出照片输出人脸3D建模, An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+
+
 
 -[开源剪影(平替)](https://github.com/jub0t/concat)
 
