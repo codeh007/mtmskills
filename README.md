@@ -119,6 +119,9 @@ https://github.com/yikart/AiToEarn
 - https://github.com/elementalsouls/Claude-BugHunter
 - https://github.com/jiwoochris/artex-global/
 - https://github.com/BitterSecurity/Decepticon 红队. Autonomous Hacking Agent for Red Team
+- [OpenHack](https://github.com/openhackai/OpenHack) 红队The #1 Open Source Pentest Harness
+
+
 
 
 
