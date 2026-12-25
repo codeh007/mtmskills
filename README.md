@@ -88,8 +88,6 @@ https://github.com/yikart/AiToEarn
 
 - bombadil - Property-based testing for web and terminal UIs, 用探索模式, 找到UI bug
 
-
-
 ## 社媒侦测
 
 - https://github.com/sherlock-project/sherlock
@@ -121,10 +119,6 @@ https://github.com/yikart/AiToEarn
 - https://github.com/BitterSecurity/Decepticon 红队. Autonomous Hacking Agent for Red Team
 - [OpenHack](https://github.com/openhackai/OpenHack) 红队The #1 Open Source Pentest Harness
 
-
-
-
-
 ## 视频自动配音
 
 - [Seed Audio 1.5 发布，影视级配音]
@@ -146,6 +140,9 @@ https://github.com/yikart/AiToEarn
 
 - [mirage](https://cactuscompute.com/blog/mirage) 22M体积可嵌入到浏览器的视觉模型.A small vision model that describes images, finds objects, reads text, draws masks and fills structured forms, locally on consumer hardware.
 
+## 自动化操作
+
+- [NOCA](https://github.com/NVIDIA/NOCA) 英伟达新开源的 skydive 平替, NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 
 - 
 
